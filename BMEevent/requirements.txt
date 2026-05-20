@@ -1,0 +1,27 @@
+# 1. 核心深度学习框架
+torch>=2.1.0
+torchvision
+torchaudio
+
+# 2. 视频与图像处理库
+decord
+opencv-python
+Pillow
+numpy
+pandas
+
+# 3. 机器学习与评估指标
+scikit-learn
+
+# 4. 前沿模型库与训练脚手架
+transformers
+timm
+pytorch-lightning
+accelerate
+
+# 5. Transformer 极限加速库 (推荐)
+xformers
+
+# 6. 实验监控
+wandb
+tensorboard
